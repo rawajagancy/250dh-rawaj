@@ -138,7 +138,6 @@ footer a{color:var(--sun);font-weight:700;margin:0 10px}
     </div>
     <div class="proof"><span>👥 أكثر من 150 متدرب</span><span>💻 أونلاين</span><span>⏳ مقاعد محدودة</span></div>
   </div>
-  <!-- باغي تحط صورتك؟ بدل الرسمة ب: <img src="photo.jpg" alt="" style="width:100%;border-radius:20px;border:3px solid #1A1040"> -->
   <svg viewBox="0 0 340 400" role="img" aria-label="إعلان على الهاتف وارتفاع المبيعات" font-family="Cairo,sans-serif" font-weight="800">
     <circle cx="170" cy="205" r="150" fill="#FFD23F" stroke="#1A1040" stroke-width="5"/>
     <g class="bob">
@@ -236,7 +235,7 @@ footer a{color:var(--sun);font-weight:700;margin:0 10px}
 </a>
 
 <script>
-    // رابط Google Apps Script الخاص بكِ
+    // رابط Google Apps Script (Web App /exec) الخاص بالشيت الجديد
     const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz3IuQBG80h6NryVxaDoLoaAWx935cwJvf__pxdtjEkME1d3ZFd99SdcTuu8hvTUZEY/exec';
 
     // العد التنازلي (توقيت المغرب)
@@ -321,3 +320,6 @@ footer a{color:var(--sun);font-weight:700;margin:0 10px}
 </script>
 </body>
 </html>
+```[cite: 2]
+
+ملاحظة سريعة: كود `doPost` و `doGet` اللي صيفطتي قبل كيتحط في **Apps Script** داخل الشيت (ماشي في ملف HTML)، وبعد ما تحفظو خاصك دير **Deploy > New deployment** وتعوّض الرابط `/exec` اللي غادي يعطيك في `GOOGLE_SCRIPT_URL` باش يبدا يوصلك الاسم والهاتف في الشيت الجديد[cite: 2].
